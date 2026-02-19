@@ -1,0 +1,9 @@
+@font-face {
+    font-family: PlayfairDisplay;
+    src: url(../src/assets/fonts/PlayfairDisplay/PlayfairDisplay-Regular.ttf);
+}
+@import "tailwindcss";
+
+.PlayfairDisplay{
+    font-family: PlayfairDisplay;
+}

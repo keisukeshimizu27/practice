@@ -1,0 +1,15 @@
+@font-face {
+    font-family: Oswald;
+    src: url(../src/assets/fonts/Oswald/Oswald-Bold.ttf);
+    font-family: PlayfairDisplay;
+    src: url(../src/assets/fonts/PlayfairDisplay/PlayfairDisplay-Regular.ttf);
+}
+@import "tailwindcss";
+
+.Oswald{
+    font-family: Oswald;
+}
+
+.PlayfairDisplay{
+    font-family: PlayfairDisplay;
+}
