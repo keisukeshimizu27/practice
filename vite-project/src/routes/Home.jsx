@@ -2,20 +2,23 @@ import React from 'react'
 import './Home.css'
 import { useState } from 'react';
 import { Link } from "react-router-dom";
+import gpisicon from '../assets/icons/gpisicon.png'
+
 function Home() {
   const [isOpen, setIsOpen] = useState(false);
   return (
     <>
-    <header className="bg-linear-to-r from-[#ff0200] to-[#ffb800] text-red-800 p-6 shadow flex items-center justify-between relative ">
-            <div className="flex items-center gap-3">
-              <button className="text-2xl" onMouseEnter={() => setIsOpen(true)} onMouseLeave={() => setIsOpen(false)}>☰</button>
-              <h1 className="PlayfairDisplay text-3xl md:text-5xl font-bold absolute left-1/2 -translate-x-1/2">Production Reports</h1>
-            </div>
-            <Link to="/" className="font-semibold hover:underline">Home</Link>
+        <header className="bg-linear-to-r from-[#ff0200] to-[#ffb800] text-red-800 p-6 shadow flex items-center justify-between relative ">
+                <div className="flex items-center gap-3">
+                  <button className="text-2xl" onMouseEnter={() => setIsOpen(true)} onMouseLeave={() => setIsOpen(false)}>☰</button>
+                  <img src={gpisicon} width={169} alt="logo"></img>
+                  <h1 className="PlayfairDisplay text-3xl md:text-5xl font-bold absolute left-1/2 -translate-x-1/2">Production Reports</h1>
+                </div>
+                <Link to="/" className="font-semibold hover:text-red-600">Home</Link>
         </header>
     
         <div className="flex bg-gray-100 Oswald min-h-screen">
-            <aside className={`fixed top-20 left-0 w-64 h-[calc(100vh-5rem)] bg-white shadow-md transform transition-transform duration-300 z-40 ${isOpen ? "translate-x-0" : "-translate-x-full"}`} onMouseEnter={() => setIsOpen(true)} onMouseLeave={() => setIsOpen(false)}>
+            <aside className={`absolute h-full w-64 bg-white shadow-md transform transition-transform duration-300 z-40 ${isOpen ? "translate-x-0" : "-translate-x-full"}`} onMouseEnter={() => setIsOpen(true)} onMouseLeave={() => setIsOpen(false)}>
               <nav className="p-4 space-y-2 h-full">
                 <h2 className="text-gray-500 uppercase text-sm font-semibold">
                   Dashboards

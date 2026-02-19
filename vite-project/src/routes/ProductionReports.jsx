@@ -118,7 +118,7 @@ function ProductionReports() {
     </header>
 
     <div className="flex bg-gray-100 Oswald min-h-screen">
-        <aside className={`fixed top-20 left-0 w-64 h-[calc(100vh-5rem)] bg-white shadow-md transform transition-transform duration-300 z-40 ${isOpen ? "translate-x-0" : "-translate-x-full"}`} onMouseEnter={() => setIsOpen(true)} onMouseLeave={() => setIsOpen(false)}>
+        <aside className={`absolute h-full w-64 bg-white shadow-md transform transition-transform duration-300 z-40 ${isOpen ? "translate-x-0" : "-translate-x-full"}`} onMouseEnter={() => setIsOpen(true)} onMouseLeave={() => setIsOpen(false)}>
           <nav className="p-4 space-y-2 h-full">
             <h2 className="text-gray-500 uppercase text-sm font-semibold">
               Dashboards
@@ -142,7 +142,7 @@ function ProductionReports() {
     <main className={`flex-1 space-y-6 transition-all duration-300 p-6 ${isOpen ? "ml-64" : "ml-0"}`}>
         <div class="bg-white p-4 rounded shadow">
           <h2 class="text-lg font-semibold mb-3">Overview</h2>
-        
+            
           <div className='grid grid-cols-7 gap-10 text-center text-xs px-4 py-4'>
             <select name="" id="" className='border rounded'>
                 <option value="">a</option>
